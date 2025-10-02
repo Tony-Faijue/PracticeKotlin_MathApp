@@ -17,23 +17,25 @@ import androidx.compose.ui.tooling.preview.Preview
 import com.example.mathapp.ui.theme.MathAppTheme
 
 class MainActivity : ComponentActivity() {
-    private lateinit var input1: EditText
-    private lateinit var input2: EditText
-    private lateinit var addBtn: Button
-    private lateinit var result: TextView
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         //inflate the layout set the content view of the activity
         setContentView(R.layout.activity_main)
-        //initialize UI Components
-        input1 = findViewById(R.id.input_1)
-        input2 = findViewById(R.id.input_2)
-        addBtn = findViewById(R.id.result_btn)
-        result = findViewById(R.id.result_output)
 
-        //Add button add click listener
-        //add_btn.setOnClickListener(View v){}
+        //initialize UI Components
+        val input1: EditText = findViewById(R.id.input_1)
+        val input2: EditText = findViewById(R.id.input_2)
+        val addBtn: Button = findViewById(R.id.result_btn)
+        val result: TextView = findViewById(R.id.result_output)
+
+        //Add button onclick listener
+        addBtn.setOnClickListener(){
+            val num1: Double = input1.text.toString().toDouble();
+            val num2: Double = input2.text.toString().toDouble();
+            val sum: Double = num1 + num2;
+            result.setText(sum.toString());
+        }
     }
 }
 
