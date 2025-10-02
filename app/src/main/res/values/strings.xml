@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">MathApp</string>
+    <string name="label_heading">Add Two Numbers</string>
+    <string name="first_num_label">First Number</string>
+    <string name="second_num_label">Second Number</string>
+    <string name="add_label">Add</string>
+    <string name="input1">Num 1</string>
+    <string name="input2">Num 2</string>
+    <string name="add_btn_label">Add</string>
+    <string name="result_text">Result</string>
+
+
+</resources>
