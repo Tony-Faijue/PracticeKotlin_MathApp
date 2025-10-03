@@ -7,7 +7,8 @@
     <string name="input1">Num 1</string>
     <string name="input2">Num 2</string>
     <string name="add_btn_label">Add</string>
+    <string name="sub_btn_label">Subtract</string>
+    <string name="mux_btn_label">Multiply</string>
+    <string name="div_btn_label">Divide</string>
     <string name="result_text">Result</string>
-
-
 </resources>
