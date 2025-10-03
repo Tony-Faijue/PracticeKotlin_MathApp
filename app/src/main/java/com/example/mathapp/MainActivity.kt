@@ -26,15 +26,37 @@ class MainActivity : ComponentActivity() {
         //initialize UI Components
         val input1: EditText = findViewById(R.id.input_1)
         val input2: EditText = findViewById(R.id.input_2)
-        val addBtn: Button = findViewById(R.id.result_btn)
+        val addBtn: Button = findViewById(R.id.add_btn)
+        val subBtn: Button = findViewById(R.id.sub_btn)
+        val muxBtn: Button = findViewById(R.id.mux_btn)
+        val divBtn: Button = findViewById(R.id.div_btn)
+
         val result: TextView = findViewById(R.id.result_output)
 
-        //Add button onclick listener
+        //Add button onclick listeners
         addBtn.setOnClickListener(){
-            val num1: Double = input1.text.toString().toDouble();
-            val num2: Double = input2.text.toString().toDouble();
-            val sum: Double = num1 + num2;
-            result.setText(sum.toString());
+            val num1: Double = input1.text.toString().toDouble()
+            val num2: Double = input2.text.toString().toDouble()
+            val sum: Double = num1 + num2
+            result.setText(sum.toString())
+        }
+        subBtn.setOnClickListener(){
+            val num1: Double = input1.text.toString().toDouble()
+            val num2: Double = input2.text.toString().toDouble()
+            val sum: Double = num1 - num2
+            result.setText(sum.toString())
+        }
+        muxBtn.setOnClickListener(){
+            val num1: Double = input1.text.toString().toDouble()
+            val num2: Double = input2.text.toString().toDouble()
+            val sum: Double = num1 * num2
+            result.setText(sum.toString())
+        }
+        divBtn.setOnClickListener(){
+            val num1: Double = input1.text.toString().toDouble()
+            val num2: Double = input2.text.toString().toDouble()
+            val sum: Double = num1 / num2
+            result.setText(sum.toString())
         }
     }
 }
